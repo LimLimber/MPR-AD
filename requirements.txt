@@ -1,0 +1,13 @@
+# Install a mutually compatible CUDA-enabled torch / torchvision pair first.
+# Import dependency list; not a version-locked experiment environment.
+numpy
+scipy
+scikit-learn
+scikit-image
+opencv-python-headless
+pandas
+matplotlib
+Pillow
+timm
+tabulate
+colorama
